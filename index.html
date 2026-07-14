@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buah Segar Tasikmalaya | 100% Segar & Garansi Kualitas</title>
+    <meta name="description"
+        content="Pesan buah segar langsung dari petani lokal & impor. Fitur Build Your Own Box, langganan pengiriman, dan garansi kesegaran 100%.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="ri-leaf-line"></i>
+                BuahSegar<span>.</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Beranda</a></li>
+                    <li class="nav-item"><a href="#products" class="nav-link">Katalog</a></li>
+                    <li class="nav-item"><a href="#build-box" class="nav-link">Custom Box</a></li>
+                    <li class="nav-item"><a href="#subscription" class="nav-link">Langganan</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn"><i class="ri-search-line"></i></button>
+                <button class="icon-btn cart-btn">
+                    <i class="ri-shopping-cart-2-line"></i>
+                    <span class="cart-badge">0</span>
+                </button>
+                <button class="btn btn-primary login-btn">Masuk</button>
+                <button class="icon-btn menu-toggle" id="menu-toggle"><i class="ri-menu-line"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="badge">🍓 100% Segar Setiap Hari</span>
+                <h1 class="hero-title">Pilihan Buah Terbaik Langsung dari <span>Petani</span></h1>
+                <p class="hero-description">Nikmati kemudahan pesan buah segar dengan garansi kesegaran 100%. Sehat
+                    untuk keluarga, pengiriman cepat & aman ke seluruh Tasikmalaya.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary btn-lg">Pesan Sekarang</a>
+                    <a href="#build-box" class="btn btn-outline btn-lg">Build Your Box</a>
+                </div>
+
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <h3>24/7</h3>
+                        <p>Layanan Pesan</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <p>Garansi Segar</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>5K+</h3>
+                        <p>Pelanggan Setia</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <!-- <img src="gambar.jpeg" alt="Buah Segar Beragam"> -->
+                    <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?q=80&w=1000&auto=format&fit=crop"
+                        alt="Buah Segar Beragam">
+                </div>
+                <div class="floating-card top-left">
+                    <i class="ri-truck-line"></i> Pengiriman Cepat
+                </div>
+                <div class="floating-card bottom-right">
+                    <i class="ri-shield-check-line"></i> Aman & Terpercaya
+                </div>
+            </div>
+        </section>
+
+        <!-- Value Propositions Section -->
+        <section class="features section">
+            <div class="section-title-wrapper">
+                <h2 class="section-title">Kenapa Memilih Kami?</h2>
+                <p class="section-subtitle">Nilai lebih yang kami berikan untuk kesehatan dan kenyamanan Anda.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="ri-leaf-fill"></i></div>
+                    <h3>Garansi 100% Segar</h3>
+                    <p>Uang kembali atau ganti baru jika buah yang sampai tidak segar.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="ri-box-3-fill"></i></div>
+                    <h3>Build Your Own Box</h3>
+                    <p>Bebas pilih dan campur buah kesukaanmu dalam satu kotak custom.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="ri-calendar-check-fill"></i></div>
+                    <h3>Paket Langganan</h3>
+                    <p>Kirim buah segar rutin harian, mingguan, atau bulanan dengan diskon.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="ri-information-fill"></i></div>
+                    <h3>Transparansi & Nutrisi</h3>
+                    <p>Informasi asal buah (lokal/impor) dan kandungan nutrisi lengkap.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products section" id="products">
+            <div class="section-title-wrapper">
+                <h2 class="section-title">Katalog Buah Segar</h2>
+                <p class="section-subtitle">Dipanen langsung dari kebun, siap diantar ke rumah Anda.</p>
+            </div>
+
+            <div class="product-filters">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="lokal">Lokal</button>
+                <button class="filter-btn" data-filter="impor">Impor</button>
+                <button class="filter-btn" data-filter="paket">Paket Diet</button>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <article class="product-card" data-category="lokal">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?q=80&w=600&auto=format&fit=crop"
+                            alt="Nanas Tasikmalaya">
+                        <span class="product-tag origin">Petani Lokal</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Nanas Madu Premium</h3>
+                        <p class="product-price">Rp 15.000 <span class="unit">/ pcs</span></p>
+                        <button class="btn btn-outline btn-full add-to-cart">Tambah ke Keranjang</button>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="product-card" data-category="impor">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?q=80&w=600&auto=format&fit=crop"
+                            alt="Mangga">
+                        <span class="product-tag origin import">Impor</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Mangga Harum Manis</h3>
+                        <p class="product-price">Rp 25.000 <span class="unit">/ kg</span></p>
+                        <button class="btn btn-outline btn-full add-to-cart">Tambah ke Keranjang</button>
+                    </div>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="product-card" data-category="lokal">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1587132137056-bfbf0166836e?q=80&w=600&auto=format&fit=crop"
+                            alt="Pisang">
+                        <span class="product-tag origin">Petani Lokal</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Pisang Cavendish</h3>
+                        <p class="product-price">Rp 20.000 <span class="unit">/ sisir</span></p>
+                        <button class="btn btn-outline btn-full add-to-cart">Tambah ke Keranjang</button>
+                    </div>
+                </article>
+
+                <!-- Product 4 -->
+                <article class="product-card" data-category="impor">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6fac6?q=80&w=600&auto=format&fit=crop"
+                            alt="Apel Fuji">
+                        <span class="product-tag origin import">Impor</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Apel Fuji Super</h3>
+                        <p class="product-price">Rp 45.000 <span class="unit">/ kg</span></p>
+                        <button class="btn btn-outline btn-full add-to-cart">Tambah ke Keranjang</button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="text-center mt-2">
+                <a href="#" class="btn btn-outline">Lihat Semua Katalog</a>
+            </div>
+        </section>
+
+        <!-- Build Your Own Box Section -->
+        <section class="build-box section" id="build-box">
+            <div class="build-box-container">
+                <div class="build-box-content">
+                    <h2 class="section-title text-left">Custom Parcel Buah<br><span>Build Your Own Box</span></h2>
+                    <p>Bebas pilih kombinasi buah kesukaan Anda atau orang tersayang. Cocok untuk hadiah ulang tahun,
+                        jenguk orang sakit, atau persediaan mingguan.</p>
+                    <ul class="box-steps">
+                        <li><i class="ri-check-line"></i> Pilih ukuran box (S, M, L)</li>
+                        <li><i class="ri-check-line"></i> Masukkan buah pilihan Anda</li>
+                        <li><i class="ri-check-line"></i> Tambahkan kartu ucapan (Opsional)</li>
+                        <li><i class="ri-check-line"></i> Kami kemas eksklusif & kirim!</li>
+                    </ul>
+                    <button class="btn btn-primary btn-lg mt-1">Mulai Rakit Box</button>
+                </div>
+                <div class="build-box-image">
+                    <img src="https://images.unsplash.com/photo-1596547609652-976d8b3da7e7?q=80&w=800&auto=format&fit=crop"
+                        alt="Parcel Buah Box">
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action / Segments -->
+        <section class="cta-section section">
+            <div class="cta-banner">
+                <div class="cta-text">
+                    <h2>Sehat Bersama Buah Segar</h2>
+                    <p>Dapatkan diskon 15% untuk pelanggan baru. Kumpulkan poin reward di setiap transaksi!</p>
+                </div>
+                <div class="cta-form">
+                    <input type="email" placeholder="Masukkan email Anda" class="form-input">
+                    <button class="btn btn-primary">Klaim Diskon</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-about">
+                <a href="#" class="logo footer-logo">
+                    <i class="ri-leaf-line"></i>
+                    BuahSegar<span>.</span>
+                </a>
+                <p>Website e-commerce buah segar terpercaya di Tasikmalaya. Komitmen kami memberikan kualitas terbaik
+                    langsung dari petani.</p>
+                <div class="social-links">
+                    <a href="#"><i class="ri-instagram-line"></i></a>
+                    <a href="#"><i class="ri-facebook-circle-line"></i></a>
+                    <a href="#"><i class="ri-tiktok-line"></i></a>
+                    <a href="#"><i class="ri-whatsapp-line"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Layanan</h3>
+                <ul>
+                    <li><a href="#">Katalog Buah</a></li>
+                    <li><a href="#">Build Your Box</a></li>
+                    <li><a href="#">Paket Langganan</a></li>
+                    <li><a href="#">Mitra Bisnis / B2B</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Bantuan</h3>
+                <ul>
+                    <li><a href="#">Cara Pesan</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Kebijakan Pengiriman</a></li>
+                    <li><a href="#">Syarat & Ketentuan</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Kontak</h3>
+                <p><i class="ri-map-pin-line"></i> Jl. Tasikmalaya No 123, Jawa Barat</p>
+                <p><i class="ri-phone-line"></i> +62 812 3456 7890</p>
+                <p><i class="ri-mail-line"></i> halo@buahsegar.com</p>
+
+                <div class="payment-partners mt-1">
+                    <p class="small-text">Pembayaran Aman Via:</p>
+                    <div class="payment-icons">
+                        <!-- Simulated Payment Gateway Icons -->
+                        <span class="pay-badge">Midtrans</span>
+                        <span class="pay-badge">QRIS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Buah Segar Tasikmalaya - Kelompok 3 Kewirausahaan. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="#" class="floating-wa">
+        <i class="ri-whatsapp-line"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
